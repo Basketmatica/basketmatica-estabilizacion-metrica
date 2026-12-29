@@ -8,6 +8,7 @@ os.environ.setdefault("OMP_NUM_THREADS", "1")  # un hilo por proceso: el reparto
 os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
 
 import json
+import sys
 from concurrent.futures import ProcessPoolExecutor
 from itertools import pairwise
 from pathlib import Path
@@ -15,6 +16,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+from estabilizacion import graficos as gr
 from estabilizacion import mitades as mt
 from estabilizacion import prediccion as pr
 from estabilizacion.datos import RUTA_DATOS, TEMPORADAS, cargar, con_contexto
@@ -24,6 +26,7 @@ SALIDA = Path(__file__).resolve().parents[1] / "outputs"
 REPARTOS, REPARTOS_SENS, REMUESTREOS = 1000, 200, 2000
 PARTIDOS_CURVA = [2, 4, 6, 8, 10, 12, 15]
 PARTIDOS_PRUEBA = [5, 10, 15]
+CLAVES_CURVA = ["3P%", "TS%", "TOV%", "DRB%", "AST%"]
 TEMPORADA_GANCHO, MINIMO_GANCHO = "2026_27", 40
 
 
@@ -147,14 +150,91 @@ def resumen_prueba(filas: pd.DataFrame) -> dict:
     return out
 
 
+def cruce_con_la_media(res: list[dict], prueba: dict) -> dict:
+    """EXPLORATORIO, posterior al preregistro.
+
+    Con el modelo, el error del dato en bruto (σ²/n) iguala al de la media de la liga (τ²) justo en
+    n = M. Se mira si en la prueba predictiva el dato en bruto gana a la media cuando el jugador
+    típico ha pasado el umbral de 0,5, y pierde cuando no.
+    """
+    filas = [
+        {
+            "metrica": r["clave"],
+            "partidos": n,
+            "pasado_el_umbral": n >= r["partidos_05"],
+            "gana_el_bruto": p["bruto"] < p["media"],
+        }
+        for r in res
+        for n in PARTIDOS_PRUEBA
+        for p in [prueba[r["clave"]][str(n)]]
+    ]
+    fallos = [f for f in filas if f["pasado_el_umbral"] != f["gana_el_bruto"]]
+    return {"casos": len(filas), "aciertos": len(filas) - len(fallos), "fallos": fallos}
+
+
+def _lider(d: pd.DataFrame) -> pd.Series:
+    """Regla del preregistro: mejor 3P% con al menos 40 intentos; en empate, más intentos."""
+    # solo por id: acb.com cambia a veces la grafía del nombre a mitad de temporada
+    g = d.groupby("player_id", as_index=False).agg(
+        player_name=("player_name", "last"),
+        fg3_made=("fg3_made", "sum"),
+        fg3_att=("fg3_att", "sum"),
+    )
+    g = g[g.fg3_att >= MINIMO_GANCHO].assign(p=lambda t: t.fg3_made / t.fg3_att)
+    return g.sort_values(["p", "fg3_att"], ascending=False).iloc[0]
+
+
+def lideres_j14(d: pd.DataFrame, triple: dict) -> dict:
+    """EXPLORATORIO: el líder de 3P% tras la J14 de cada temporada pasada y qué hizo después."""
+    filas = []
+    for s, t in d.groupby("season"):
+        antes, despues = t[t.jornada <= 14], t[t.jornada > 14]
+        lider, media = _lider(antes), antes.fg3_made.sum() / antes.fg3_att.sum()
+        r = despues[despues.player_id == lider.player_id][["fg3_made", "fg3_att"]].sum()
+        filas.append(
+            {
+                "season": s,
+                "jugador": lider.player_name,
+                "metidos": int(lider.fg3_made),
+                "intentos": int(lider.fg3_att),
+                "valor": float(lider.p),
+                "corregido": float(pr.corregir(lider.p, lider.fg3_att, media, triple["liga"]["m"])),
+                "resto_metidos": int(r.fg3_made),
+                "resto_intentos": int(r.fg3_att),
+                "resto": float(r.fg3_made / r.fg3_att) if r.fg3_att else None,
+            }
+        )
+    t = pd.DataFrame(filas)
+    return {
+        "antes": float(t.metidos.sum() / t.intentos.sum()),
+        "despues": float(t.resto_metidos.sum() / t.resto_intentos.sum()),
+        "corregido": float(np.average(t.corregido, weights=t.resto_intentos)),
+        "despues_max": float(t.resto.max()),
+        "despues_min": float(t.resto.min()),
+        "temporadas": filas,
+    }
+
+
+def llegan_al_umbral(d: pd.DataFrame, triple: dict) -> dict:
+    """EXPLORATORIO: quién alcanza el umbral de triples en una temporada o sumando varias."""
+    m = round(triple["liga"]["m"])  # el umbral tal como se publica: 206 triples, no 206,07
+    una = d.groupby(["season", "player_id"]).fg3_att.sum()
+    una = una[una >= m]
+    varias = d.groupby("player_id").fg3_att.sum()
+    return {
+        "temporadas": len(una),
+        "jugadores": int(una.index.get_level_values("player_id").nunique()),
+        "jugadores_sumando_temporadas": int((varias >= m).sum()),
+        "jugadores_sumando_temporadas_07": int((varias >= mt.umbral(m, 0.7)).sum()),
+    }
+
+
 def gancho(triple: dict) -> dict | None:
     """Líder de 3P% de la temporada en curso, con la regla del preregistro."""
     if not (RUTA_DATOS / f"acb_jugador_partido_{TEMPORADA_GANCHO}.parquet").exists():
         return None
     d = cargar([TEMPORADA_GANCHO])
-    g = d.groupby(["player_id", "player_name"], as_index=False)[["fg3_made", "fg3_att"]].sum()
-    g = g[g.fg3_att >= MINIMO_GANCHO].assign(p=lambda t: t.fg3_made / t.fg3_att)
-    lider = g.sort_values(["p", "fg3_att"], ascending=False).iloc[0]
+    lider = _lider(d)
     m, media = triple["liga"]["m"], float(d.fg3_made.sum() / d.fg3_att.sum())
     n = int(lider.fg3_att)
     return {
@@ -165,7 +245,7 @@ def gancho(triple: dict) -> dict | None:
         "valor": float(lider.p),
         "jornada": int(d.jornada.max()),
         "hasta": str(d.date.max().date()),
-        "candidatos": len(g),
+        "candidatos": int((d.groupby("player_id").fg3_att.sum() >= MINIMO_GANCHO).sum()),
         "media_liga": media,
         "fiabilidad": n / (n + m),
         "corregido": float(pr.corregir(lider.p, n, media, m)),
@@ -199,8 +279,19 @@ def guardar(res: list[dict], d: pd.DataFrame, salida: Path = SALIDA) -> dict:
         "metricas": {r["clave"]: {k: v for k, v in r.items() if k != "prueba"} for r in res},
         "prueba": resumen_prueba(prueba),
     }
+    todo["exploratorio"] = {"cruce_con_la_media": cruce_con_la_media(res, todo["prueba"])}
     if "3P%" in todo["metricas"]:
-        todo["gancho"] = gancho(todo["metricas"]["3P%"])
+        triple = todo["metricas"]["3P%"]
+        todo["exploratorio"] |= {
+            "lideres_j14": lideres_j14(d, triple),
+            "umbral_del_triple": llegan_al_umbral(d, triple),
+            # ruido por tiro medido, frente al de una moneda que cae de cara lo que la media
+            "ruido_del_triple": {
+                "medido": triple["liga"]["sigma2"],
+                "moneda": triple["media_liga"] * (1 - triple["media_liga"]),
+            },
+        }
+        todo["gancho"] = gancho(triple)
     umbrales = {
         r["clave"]: {
             "unidad": r["unidad"],
@@ -246,9 +337,25 @@ def guardar(res: list[dict], d: pd.DataFrame, salida: Path = SALIDA) -> dict:
     return todo
 
 
+def figuras(salida: Path = SALIDA) -> None:
+    """Dibuja las cuatro figuras del artículo a partir de resultados.json."""
+    r = json.loads((salida / "resultados.json").read_text(encoding="utf-8"))
+    destino = salida / "figuras"
+    destino.mkdir(parents=True, exist_ok=True)
+    for nombre, fig in {
+        "fig1_umbrales": gr.fig_umbrales(r["metricas"]),
+        "fig2_curvas": gr.fig_curvas(r["metricas"], CLAVES_CURVA),
+        "fig3_puesto": gr.fig_puesto(r["metricas"]),
+        "fig4_prediccion": gr.fig_prueba(r["prueba"]),
+    }.items():
+        fig.savefig(destino / f"{nombre}.png", metadata={"Software": None})
+
+
 def main() -> None:
-    d = cargar()
-    guardar(analizar(d), d)
+    if "--solo-figuras" not in sys.argv:
+        d = cargar()
+        guardar(analizar(d), d)
+    figuras()
     print(f"outputs/ regenerado en {SALIDA}")
 
 

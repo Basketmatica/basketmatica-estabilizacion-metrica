@@ -1,0 +1,1843 @@
+{
+ "datos": {
+  "temporadas": 10,
+  "partidos": 2979,
+  "jugadores": 1301,
+  "jugadores_temporada": 3050,
+  "max_triples_temporada": 273
+ },
+ "metricas": {
+  "3P%": {
+   "clave": "3P%",
+   "nombre": "% de triples",
+   "unidad": "triples intentados",
+   "minimo": 30,
+   "jugadores_temporada": 1658,
+   "jugadores": 684,
+   "media_liga": 0.353718,
+   "tau": 0.032987,
+   "liga": {
+    "tau2": 0.001088,
+    "sigma2": 0.224226,
+    "m": 206.067383,
+    "m_bajo": 165.339418,
+    "m_alto": 249.924872,
+    "distinguible": true,
+    "n_07": 480.823893
+   },
+   "puesto": {
+    "tau2": 0.001147,
+    "sigma2": 0.224534,
+    "m": 195.785127,
+    "m_bajo": 141.30042,
+    "m_alto": 230.552126,
+    "distinguible": true,
+    "n_07": 456.831962,
+    "jugadores_temporada": 1628
+   },
+   "n_por_partido": 3.0,
+   "partidos_05": 68.689128,
+   "partidos_07": 160.274631,
+   "n_mediana": 78.0,
+   "n_maxima": 273.0,
+   "llegan_05": 0.010856,
+   "llegan_07": 0.0,
+   "sensibilidad": {
+    "minimo_mitad": 186.839712,
+    "minimo_doble": 247.524801,
+    "sin_ponderar": 180.152825,
+    "cronologico": 176.000851,
+    "sin_2025_26": 208.073027,
+    "sin_2019_20_y_2020_21": 191.956082
+   },
+   "curva": [
+    {
+     "partidos": 2,
+     "n": 4.231601,
+     "r": 0.023005,
+     "prevista": 0.020122
+    },
+    {
+     "partidos": 4,
+     "n": 8.901105,
+     "r": 0.0539,
+     "prevista": 0.041407
+    },
+    {
+     "partidos": 6,
+     "n": 14.099649,
+     "r": 0.081457,
+     "prevista": 0.064041
+    },
+    {
+     "partidos": 8,
+     "n": 19.363516,
+     "r": 0.105211,
+     "prevista": 0.085896
+    },
+    {
+     "partidos": 10,
+     "n": 24.612908,
+     "r": 0.127815,
+     "prevista": 0.106697
+    },
+    {
+     "partidos": 12,
+     "n": 29.843075,
+     "r": 0.147921,
+     "prevista": 0.126502
+    },
+    {
+     "partidos": 15,
+     "n": 37.688857,
+     "r": 0.1803,
+     "prevista": 0.154617
+    }
+   ],
+   "cohorte_curva": 887,
+   "entre_temporadas": {
+    "pares": 837,
+    "r": 0.277034,
+    "conservado": 1.036898
+   }
+  },
+  "2P%": {
+   "clave": "2P%",
+   "nombre": "% de tiros de 2",
+   "unidad": "tiros de 2 intentados",
+   "minimo": 30,
+   "jugadores_temporada": 2050,
+   "jugadores": 854,
+   "media_liga": 0.536962,
+   "tau": 0.060826,
+   "liga": {
+    "tau2": 0.0037,
+    "sigma2": 0.239554,
+    "m": 64.747574,
+    "m_bajo": 55.627454,
+    "m_alto": 74.14035,
+    "distinguible": true,
+    "n_07": 151.077672
+   },
+   "puesto": {
+    "tau2": 0.002027,
+    "sigma2": 0.239644,
+    "m": 118.231741,
+    "m_bajo": 94.522801,
+    "m_alto": 138.011333,
+    "distinguible": true,
+    "n_07": 275.874061,
+    "jugadores_temporada": 2008
+   },
+   "n_por_partido": 3.462912,
+   "partidos_05": 18.697435,
+   "partidos_07": 43.627348,
+   "n_mediana": 92.0,
+   "n_maxima": 337.0,
+   "llegan_05": 0.699024,
+   "llegan_07": 0.192683,
+   "sensibilidad": {
+    "minimo_mitad": 63.594481,
+    "minimo_doble": 67.925922,
+    "sin_ponderar": 60.127012,
+    "cronologico": 70.966827,
+    "sin_2025_26": 68.400145,
+    "sin_2019_20_y_2020_21": 67.097752
+   },
+   "curva": [
+    {
+     "partidos": 2,
+     "n": 4.829992,
+     "r": 0.076205,
+     "prevista": 0.069419
+    },
+    {
+     "partidos": 4,
+     "n": 10.219902,
+     "r": 0.145115,
+     "prevista": 0.136324
+    },
+    {
+     "partidos": 6,
+     "n": 16.240105,
+     "r": 0.213769,
+     "prevista": 0.200526
+    },
+    {
+     "partidos": 8,
+     "n": 22.348311,
+     "r": 0.271982,
+     "prevista": 0.256594
+    },
+    {
+     "partidos": 10,
+     "n": 28.436401,
+     "r": 0.32458,
+     "prevista": 0.305164
+    },
+    {
+     "partidos": 12,
+     "n": 34.520413,
+     "r": 0.369577,
+     "prevista": 0.34775
+    },
+    {
+     "partidos": 15,
+     "n": 43.601379,
+     "r": 0.426003,
+     "prevista": 0.402416
+    }
+   ],
+   "cohorte_curva": 1065,
+   "entre_temporadas": {
+    "pares": 1014,
+    "r": 0.50081,
+    "conservado": 0.923998
+   }
+  },
+  "TL%": {
+   "clave": "TL%",
+   "nombre": "% de tiros libres",
+   "unidad": "tiros libres intentados",
+   "minimo": 20,
+   "jugadores_temporada": 1875,
+   "jugadores": 790,
+   "media_liga": 0.754526,
+   "tau": 0.092034,
+   "liga": {
+    "tau2": 0.00847,
+    "sigma2": 0.184699,
+    "m": 21.80569,
+    "m_bajo": 18.888584,
+    "m_alto": 24.97175,
+    "distinguible": true,
+    "n_07": 50.879943
+   },
+   "puesto": {
+    "tau2": 0.006305,
+    "sigma2": 0.184116,
+    "m": 29.20313,
+    "m_bajo": 22.127641,
+    "m_alto": 34.712255,
+    "distinguible": true,
+    "n_07": 68.140636,
+    "jugadores_temporada": 1836
+   },
+   "n_por_partido": 1.848485,
+   "partidos_05": 11.796521,
+   "partidos_07": 27.525215,
+   "n_mediana": 49.0,
+   "n_maxima": 290.0,
+   "llegan_05": 0.966933,
+   "llegan_07": 0.485333,
+   "sensibilidad": {
+    "minimo_mitad": 21.360994,
+    "minimo_doble": 21.801867,
+    "sin_ponderar": 22.188042,
+    "cronologico": 24.236403,
+    "sin_2025_26": 21.607152,
+    "sin_2019_20_y_2020_21": 23.118792
+   },
+   "curva": [
+    {
+     "partidos": 2,
+     "n": 3.317696,
+     "r": 0.126909,
+     "prevista": 0.132056
+    },
+    {
+     "partidos": 4,
+     "n": 5.322874,
+     "r": 0.188025,
+     "prevista": 0.196209
+    },
+    {
+     "partidos": 6,
+     "n": 7.843288,
+     "r": 0.252901,
+     "prevista": 0.264538
+    },
+    {
+     "partidos": 8,
+     "n": 10.809155,
+     "r": 0.318419,
+     "prevista": 0.331418
+    },
+    {
+     "partidos": 10,
+     "n": 14.074102,
+     "r": 0.379663,
+     "prevista": 0.392257
+    },
+    {
+     "partidos": 12,
+     "n": 17.496,
+     "r": 0.431627,
+     "prevista": 0.445172
+    },
+    {
+     "partidos": 15,
+     "n": 22.724133,
+     "r": 0.49667,
+     "prevista": 0.510313
+    }
+   ],
+   "cohorte_curva": 1020,
+   "entre_temporadas": {
+    "pares": 913,
+    "r": 0.632322,
+    "conservado": 0.883748
+   }
+  },
+  "eFG%": {
+   "clave": "eFG%",
+   "nombre": "% de tiro efectivo",
+   "unidad": "tiros de campo",
+   "minimo": 50,
+   "jugadores_temporada": 2132,
+   "jugadores": 873,
+   "media_liga": 0.534349,
+   "tau": 0.046718,
+   "liga": {
+    "tau2": 0.002183,
+    "sigma2": 0.34679,
+    "m": 158.892425,
+    "m_bajo": 135.722354,
+    "m_alto": 189.438845,
+    "distinguible": true,
+    "n_07": 370.748992
+   },
+   "puesto": {
+    "tau2": 0.001451,
+    "sigma2": 0.34728,
+    "m": 239.389519,
+    "m_bajo": 190.114588,
+    "m_alto": 286.651168,
+    "distinguible": true,
+    "n_07": 558.575545,
+    "jugadores_temporada": 2090
+   },
+   "n_por_partido": 5.876894,
+   "partidos_05": 27.036803,
+   "partidos_07": 63.085874,
+   "n_mediana": 158.0,
+   "n_maxima": 480.0,
+   "llegan_05": 0.49531,
+   "llegan_07": 0.018293,
+   "sensibilidad": {
+    "minimo_mitad": 149.390895,
+    "minimo_doble": 169.364306,
+    "sin_ponderar": 134.229925,
+    "cronologico": 156.011531,
+    "sin_2025_26": 167.682121,
+    "sin_2019_20_y_2020_21": 161.441389
+   },
+   "curva": [
+    {
+     "partidos": 2,
+     "n": 9.160192,
+     "r": 0.066082,
+     "prevista": 0.054508
+    },
+    {
+     "partidos": 4,
+     "n": 20.124634,
+     "r": 0.132009,
+     "prevista": 0.112417
+    },
+    {
+     "partidos": 6,
+     "n": 31.286147,
+     "r": 0.193059,
+     "prevista": 0.164509
+    },
+    {
+     "partidos": 8,
+     "n": 42.368905,
+     "r": 0.243269,
+     "prevista": 0.210517
+    },
+    {
+     "partidos": 10,
+     "n": 53.443122,
+     "r": 0.287717,
+     "prevista": 0.251692
+    },
+    {
+     "partidos": 12,
+     "n": 64.508965,
+     "r": 0.326885,
+     "prevista": 0.288758
+    },
+    {
+     "partidos": 15,
+     "n": 81.078381,
+     "r": 0.379025,
+     "prevista": 0.337868
+    }
+   ],
+   "cohorte_curva": 1083,
+   "entre_temporadas": {
+    "pares": 1081,
+    "r": 0.443095,
+    "conservado": 0.985478
+   }
+  },
+  "TS%": {
+   "clave": "TS%",
+   "nombre": "% de tiro real",
+   "unidad": "posesiones de tiro",
+   "minimo": 50,
+   "jugadores_temporada": 2182,
+   "jugadores": 892,
+   "media_liga": 0.572914,
+   "tau": 0.045137,
+   "liga": {
+    "tau2": 0.002037,
+    "sigma2": 0.330547,
+    "m": 162.244949,
+    "m_bajo": 131.435214,
+    "m_alto": 196.797974,
+    "distinguible": true,
+    "n_07": 378.571549
+   },
+   "puesto": {
+    "tau2": 0.001645,
+    "sigma2": 0.331062,
+    "m": 201.241206,
+    "m_bajo": 151.449892,
+    "m_alto": 236.602723,
+    "distinguible": true,
+    "n_07": 469.562815,
+    "jugadores_temporada": 2139
+   },
+   "n_por_partido": 6.570495,
+   "partidos_05": 24.692959,
+   "partidos_07": 57.616904,
+   "n_mediana": 177.24,
+   "n_maxima": 545.56,
+   "llegan_05": 0.557287,
+   "llegan_07": 0.042621,
+   "sensibilidad": {
+    "minimo_mitad": 153.833755,
+    "minimo_doble": 172.312614,
+    "sin_ponderar": 141.974568,
+    "cronologico": 163.072407,
+    "sin_2025_26": 170.090403,
+    "sin_2019_20_y_2020_21": 171.534089
+   },
+   "curva": [
+    {
+     "partidos": 2,
+     "n": 10.485609,
+     "r": 0.063652,
+     "prevista": 0.060705
+    },
+    {
+     "partidos": 4,
+     "n": 22.989558,
+     "r": 0.127664,
+     "prevista": 0.124111
+    },
+    {
+     "partidos": 6,
+     "n": 35.628919,
+     "r": 0.185453,
+     "prevista": 0.180059
+    },
+    {
+     "partidos": 8,
+     "n": 48.219056,
+     "r": 0.234306,
+     "prevista": 0.229108
+    },
+    {
+     "partidos": 10,
+     "n": 60.778591,
+     "r": 0.276596,
+     "prevista": 0.272521
+    },
+    {
+     "partidos": 12,
+     "n": 73.331978,
+     "r": 0.316337,
+     "prevista": 0.311287
+    },
+    {
+     "partidos": 15,
+     "n": 92.14151,
+     "r": 0.369065,
+     "prevista": 0.362211
+    }
+   ],
+   "cohorte_curva": 1084,
+   "entre_temporadas": {
+    "pares": 1108,
+    "r": 0.412276,
+    "conservado": 0.857991
+   }
+  },
+  "TOV%": {
+   "clave": "TOV%",
+   "nombre": "% de pérdidas",
+   "unidad": "usos",
+   "minimo": 50,
+   "jugadores_temporada": 2236,
+   "jugadores": 908,
+   "media_liga": 0.146876,
+   "tau": 0.038768,
+   "liga": {
+    "tau2": 0.001503,
+    "sigma2": 0.12191,
+    "m": 81.112565,
+    "m_bajo": 73.884824,
+    "m_alto": 90.662571,
+    "distinguible": true,
+    "n_07": 189.262653
+   },
+   "puesto": {
+    "tau2": 0.000963,
+    "sigma2": 0.121748,
+    "m": 126.385437,
+    "m_bajo": 115.570254,
+    "m_alto": 145.674743,
+    "distinguible": true,
+    "n_07": 294.899354,
+    "jugadores_temporada": 2192
+   },
+   "n_por_partido": 7.610749,
+   "partidos_05": 10.657633,
+   "partidos_07": 24.86781,
+   "n_mediana": 203.38,
+   "n_maxima": 669.56,
+   "llegan_05": 0.919499,
+   "llegan_07": 0.547853,
+   "sensibilidad": {
+    "minimo_mitad": 79.620835,
+    "minimo_doble": 85.75632,
+    "sin_ponderar": 70.209643,
+    "cronologico": 77.430657,
+    "sin_2025_26": 80.277257,
+    "sin_2019_20_y_2020_21": 81.63062
+   },
+   "curva": [
+    {
+     "partidos": 2,
+     "n": 12.501943,
+     "r": 0.134833,
+     "prevista": 0.133547
+    },
+    {
+     "partidos": 4,
+     "n": 27.199575,
+     "r": 0.258736,
+     "prevista": 0.251122
+    },
+    {
+     "partidos": 6,
+     "n": 41.920422,
+     "r": 0.349316,
+     "prevista": 0.340725
+    },
+    {
+     "partidos": 8,
+     "n": 56.599423,
+     "r": 0.419789,
+     "prevista": 0.410999
+    },
+    {
+     "partidos": 10,
+     "n": 71.256214,
+     "r": 0.475607,
+     "prevista": 0.467656
+    },
+    {
+     "partidos": 12,
+     "n": 85.921398,
+     "r": 0.522738,
+     "prevista": 0.514395
+    },
+    {
+     "partidos": 15,
+     "n": 107.892722,
+     "r": 0.579143,
+     "prevista": 0.570845
+    }
+   ],
+   "cohorte_curva": 1086,
+   "entre_temporadas": {
+    "pares": 1146,
+    "r": 0.664712,
+    "conservado": 1.084817
+   }
+  },
+  "FTr": {
+   "clave": "FTr",
+   "nombre": "tiros libres por tiro de campo",
+   "unidad": "tiros de campo",
+   "minimo": 50,
+   "jugadores_temporada": 2132,
+   "jugadores": 873,
+   "media_liga": 0.308079,
+   "tau": 0.12597,
+   "liga": {
+    "tau2": 0.015868,
+    "sigma2": 0.700133,
+    "m": 44.121174,
+    "m_bajo": 39.133472,
+    "m_alto": 50.479543,
+    "distinguible": true,
+    "n_07": 102.949407
+   },
+   "puesto": {
+    "tau2": 0.013173,
+    "sigma2": 0.698107,
+    "m": 52.996038,
+    "m_bajo": 46.856221,
+    "m_alto": 60.758365,
+    "distinguible": true,
+    "n_07": 123.657423,
+    "jugadores_temporada": 2090
+   },
+   "n_por_partido": 5.876894,
+   "partidos_05": 7.507567,
+   "partidos_07": 17.517656,
+   "n_mediana": 158.0,
+   "n_maxima": 480.0,
+   "llegan_05": 1.0,
+   "llegan_07": 0.775328,
+   "sensibilidad": {
+    "minimo_mitad": 42.740108,
+    "minimo_doble": 45.479934,
+    "sin_ponderar": 40.737461,
+    "cronologico": 50.159821,
+    "sin_2025_26": 46.295016,
+    "sin_2019_20_y_2020_21": 43.056473
+   },
+   "curva": [
+    {
+     "partidos": 2,
+     "n": 9.160192,
+     "r": 0.155944,
+     "prevista": 0.171921
+    },
+    {
+     "partidos": 4,
+     "n": 20.124634,
+     "r": 0.308031,
+     "prevista": 0.313244
+    },
+    {
+     "partidos": 6,
+     "n": 31.286147,
+     "r": 0.418001,
+     "prevista": 0.414895
+    },
+    {
+     "partidos": 8,
+     "n": 42.368905,
+     "r": 0.49744,
+     "prevista": 0.48987
+    },
+    {
+     "partidos": 10,
+     "n": 53.443122,
+     "r": 0.556919,
+     "prevista": 0.547773
+    },
+    {
+     "partidos": 12,
+     "n": 64.508965,
+     "r": 0.603604,
+     "prevista": 0.59384
+    },
+    {
+     "partidos": 15,
+     "n": 81.078381,
+     "r": 0.658816,
+     "prevista": 0.647593
+    }
+   ],
+   "cohorte_curva": 1083,
+   "entre_temporadas": {
+    "pares": 1081,
+    "r": 0.691158,
+    "conservado": 0.893737
+   }
+  },
+  "3PAr": {
+   "clave": "3PAr",
+   "nombre": "proporción de triples",
+   "unidad": "tiros de campo",
+   "minimo": 50,
+   "jugadores_temporada": 2132,
+   "jugadores": 873,
+   "media_liga": 0.409377,
+   "tau": 0.205283,
+   "liga": {
+    "tau2": 0.042141,
+    "sigma2": 0.197899,
+    "m": 4.696128,
+    "m_bajo": 4.13501,
+    "m_alto": 5.352584,
+    "distinguible": true,
+    "n_07": 10.957631
+   },
+   "puesto": {
+    "tau2": 0.021905,
+    "sigma2": 0.19777,
+    "m": 9.028347,
+    "m_bajo": 8.123727,
+    "m_alto": 10.25063,
+    "distinguible": true,
+    "n_07": 21.066142,
+    "jugadores_temporada": 2090
+   },
+   "n_por_partido": 5.876894,
+   "partidos_05": 0.799083,
+   "partidos_07": 1.864528,
+   "n_mediana": 158.0,
+   "n_maxima": 480.0,
+   "llegan_05": 1.0,
+   "llegan_07": 1.0,
+   "sensibilidad": {
+    "minimo_mitad": 4.589642,
+    "minimo_doble": 4.950296,
+    "sin_ponderar": 4.028938,
+    "cronologico": 6.62975,
+    "sin_2025_26": 4.641112,
+    "sin_2019_20_y_2020_21": 4.694689
+   },
+   "curva": [
+    {
+     "partidos": 2,
+     "n": 9.160192,
+     "r": 0.705885,
+     "prevista": 0.661084
+    },
+    {
+     "partidos": 4,
+     "n": 20.124634,
+     "r": 0.839071,
+     "prevista": 0.810798
+    },
+    {
+     "partidos": 6,
+     "n": 31.286147,
+     "r": 0.88973,
+     "prevista": 0.869488
+    },
+    {
+     "partidos": 8,
+     "n": 42.368905,
+     "r": 0.915694,
+     "prevista": 0.90022
+    },
+    {
+     "partidos": 10,
+     "n": 53.443122,
+     "r": 0.932256,
+     "prevista": 0.919226
+    },
+    {
+     "partidos": 12,
+     "n": 64.508965,
+     "r": 0.943193,
+     "prevista": 0.932142
+    },
+    {
+     "partidos": 15,
+     "n": 81.078381,
+     "r": 0.954241,
+     "prevista": 0.94525
+    }
+   ],
+   "cohorte_curva": 1083,
+   "entre_temporadas": {
+    "pares": 1081,
+    "r": 0.932755,
+    "conservado": 1.060042
+   }
+  },
+  "USG%": {
+   "clave": "USG%",
+   "nombre": "% de uso",
+   "unidad": "minutos",
+   "minimo": 150,
+   "jugadores_temporada": 2240,
+   "jugadores": 905,
+   "media_liga": 0.2,
+   "tau": 0.045529,
+   "liga": {
+    "tau2": 0.002073,
+    "sigma2": 0.074054,
+    "m": 35.724151,
+    "m_bajo": 32.774501,
+    "m_alto": 38.830776,
+    "distinguible": true,
+    "n_07": 83.356353
+   },
+   "puesto": {
+    "tau2": 0.0019,
+    "sigma2": 0.074012,
+    "m": 38.953565,
+    "m_bajo": 34.933024,
+    "m_alto": 41.999393,
+    "distinguible": true,
+    "n_07": 90.891651,
+    "jugadores_temporada": 2198
+   },
+   "n_por_partido": 19.10793,
+   "partidos_05": 1.869598,
+   "partidos_07": 4.362396,
+   "n_mediana": 521.691667,
+   "n_maxima": 1082.316667,
+   "llegan_05": 1.0,
+   "llegan_07": 1.0,
+   "sensibilidad": {
+    "minimo_mitad": 35.334791,
+    "minimo_doble": 36.130442,
+    "sin_ponderar": 35.654074,
+    "cronologico": 46.772043,
+    "sin_2025_26": 36.914684,
+    "sin_2019_20_y_2020_21": 35.758319
+   },
+   "curva": [
+    {
+     "partidos": 2,
+     "n": 34.997312,
+     "r": 0.504655,
+     "prevista": 0.494861
+    },
+    {
+     "partidos": 4,
+     "n": 73.770991,
+     "r": 0.680277,
+     "prevista": 0.673738
+    },
+    {
+     "partidos": 6,
+     "n": 111.849859,
+     "r": 0.76363,
+     "prevista": 0.757924
+    },
+    {
+     "partidos": 8,
+     "n": 149.859045,
+     "r": 0.812246,
+     "prevista": 0.807503
+    },
+    {
+     "partidos": 10,
+     "n": 187.870445,
+     "r": 0.844085,
+     "prevista": 0.840228
+    },
+    {
+     "partidos": 12,
+     "n": 225.862276,
+     "r": 0.866371,
+     "prevista": 0.863433
+    },
+    {
+     "partidos": 15,
+     "n": 282.835364,
+     "r": 0.890297,
+     "prevista": 0.887857
+    }
+   ],
+   "cohorte_curva": 1087,
+   "entre_temporadas": {
+    "pares": 1156,
+    "r": 0.81735,
+    "conservado": 0.857618
+   }
+  },
+  "AST%": {
+   "clave": "AST%",
+   "nombre": "% de asistencias",
+   "unidad": "minutos",
+   "minimo": 150,
+   "jugadores_temporada": 2240,
+   "jugadores": 905,
+   "media_liga": 0.141279,
+   "tau": 0.095316,
+   "liga": {
+    "tau2": 0.009085,
+    "sigma2": 0.25024,
+    "m": 27.544017,
+    "m_bajo": 24.603576,
+    "m_alto": 30.91357,
+    "distinguible": true,
+    "n_07": 64.269372
+   },
+   "puesto": {
+    "tau2": 0.003333,
+    "sigma2": 0.249836,
+    "m": 74.960955,
+    "m_bajo": 64.869239,
+    "m_alto": 86.151329,
+    "distinguible": true,
+    "n_07": 174.908896,
+    "jugadores_temporada": 2198
+   },
+   "n_por_partido": 19.10793,
+   "partidos_05": 1.441497,
+   "partidos_07": 3.363492,
+   "n_mediana": 521.691667,
+   "n_maxima": 1082.316667,
+   "llegan_05": 1.0,
+   "llegan_07": 1.0,
+   "sensibilidad": {
+    "minimo_mitad": 27.556033,
+    "minimo_doble": 27.848443,
+    "sin_ponderar": 27.61162,
+    "cronologico": 34.420541,
+    "sin_2025_26": 27.592548,
+    "sin_2019_20_y_2020_21": 27.704724
+   },
+   "curva": [
+    {
+     "partidos": 2,
+     "n": 34.998213,
+     "r": 0.580872,
+     "prevista": 0.559593
+    },
+    {
+     "partidos": 4,
+     "n": 73.770991,
+     "r": 0.740029,
+     "prevista": 0.728135
+    },
+    {
+     "partidos": 6,
+     "n": 111.849859,
+     "r": 0.81237,
+     "prevista": 0.802402
+    },
+    {
+     "partidos": 8,
+     "n": 149.859045,
+     "r": 0.853109,
+     "prevista": 0.844738
+    },
+    {
+     "partidos": 10,
+     "n": 187.870445,
+     "r": 0.878966,
+     "prevista": 0.872135
+    },
+    {
+     "partidos": 12,
+     "n": 225.862276,
+     "r": 0.89707,
+     "prevista": 0.891305
+    },
+    {
+     "partidos": 15,
+     "n": 282.835364,
+     "r": 0.916347,
+     "prevista": 0.911257
+    }
+   ],
+   "cohorte_curva": 1087,
+   "entre_temporadas": {
+    "pares": 1156,
+    "r": 0.896883,
+    "conservado": 0.95391
+   }
+  },
+  "ORB%": {
+   "clave": "ORB%",
+   "nombre": "% de rebote ofensivo",
+   "unidad": "minutos",
+   "minimo": 150,
+   "jugadores_temporada": 2240,
+   "jugadores": 905,
+   "media_liga": 0.057889,
+   "tau": 0.037571,
+   "liga": {
+    "tau2": 0.001412,
+    "sigma2": 0.074691,
+    "m": 52.912095,
+    "m_bajo": 49.145055,
+    "m_alto": 57.435455,
+    "distinguible": true,
+    "n_07": 123.461554
+   },
+   "puesto": {
+    "tau2": 0.000383,
+    "sigma2": 0.07475,
+    "m": 195.36829,
+    "m_bajo": 173.509871,
+    "m_alto": 223.075758,
+    "distinguible": true,
+    "n_07": 455.859343,
+    "jugadores_temporada": 2198
+   },
+   "n_por_partido": 19.10793,
+   "partidos_05": 2.769117,
+   "partidos_07": 6.461273,
+   "n_mediana": 521.691667,
+   "n_maxima": 1082.316667,
+   "llegan_05": 1.0,
+   "llegan_07": 1.0,
+   "sensibilidad": {
+    "minimo_mitad": 53.288176,
+    "minimo_doble": 53.319215,
+    "sin_ponderar": 52.417124,
+    "cronologico": 57.957421,
+    "sin_2025_26": 52.192738,
+    "sin_2019_20_y_2020_21": 54.718455
+   },
+   "curva": [
+    {
+     "partidos": 2,
+     "n": 34.997312,
+     "r": 0.384983,
+     "prevista": 0.398107
+    },
+    {
+     "partidos": 4,
+     "n": 73.770991,
+     "r": 0.567071,
+     "prevista": 0.582327
+    },
+    {
+     "partidos": 6,
+     "n": 111.849859,
+     "r": 0.666257,
+     "prevista": 0.678857
+    },
+    {
+     "partidos": 8,
+     "n": 149.859045,
+     "r": 0.729455,
+     "prevista": 0.739055
+    },
+    {
+     "partidos": 10,
+     "n": 187.870445,
+     "r": 0.770896,
+     "prevista": 0.780249
+    },
+    {
+     "partidos": 12,
+     "n": 225.862276,
+     "r": 0.802299,
+     "prevista": 0.810197
+    },
+    {
+     "partidos": 15,
+     "n": 282.835364,
+     "r": 0.835101,
+     "prevista": 0.842405
+    }
+   ],
+   "cohorte_curva": 1087,
+   "entre_temporadas": {
+    "pares": 1156,
+    "r": 0.877658,
+    "conservado": 1.036202
+   }
+  },
+  "DRB%": {
+   "clave": "DRB%",
+   "nombre": "% de rebote defensivo",
+   "unidad": "minutos",
+   "minimo": 150,
+   "jugadores_temporada": 2240,
+   "jugadores": 905,
+   "media_liga": 0.142111,
+   "tau": 0.050878,
+   "liga": {
+    "tau2": 0.002589,
+    "sigma2": 0.168463,
+    "m": 65.079823,
+    "m_bajo": 60.161457,
+    "m_alto": 70.75245,
+    "distinguible": true,
+    "n_07": 151.85292
+   },
+   "puesto": {
+    "tau2": 0.000947,
+    "sigma2": 0.168628,
+    "m": 178.118769,
+    "m_bajo": 158.463458,
+    "m_alto": 197.865835,
+    "distinguible": true,
+    "n_07": 415.610462,
+    "jugadores_temporada": 2198
+   },
+   "n_por_partido": 19.10793,
+   "partidos_05": 3.405906,
+   "partidos_07": 7.947115,
+   "n_mediana": 521.691667,
+   "n_maxima": 1082.316667,
+   "llegan_05": 1.0,
+   "llegan_07": 0.998661,
+   "sensibilidad": {
+    "minimo_mitad": 65.259156,
+    "minimo_doble": 64.667833,
+    "sin_ponderar": 66.229339,
+    "cronologico": 73.587232,
+    "sin_2025_26": 64.632095,
+    "sin_2019_20_y_2020_21": 66.062413
+   },
+   "curva": [
+    {
+     "partidos": 2,
+     "n": 34.997312,
+     "r": 0.346768,
+     "prevista": 0.349703
+    },
+    {
+     "partidos": 4,
+     "n": 73.770991,
+     "r": 0.526045,
+     "prevista": 0.531297
+    },
+    {
+     "partidos": 6,
+     "n": 111.849859,
+     "r": 0.626889,
+     "prevista": 0.632171
+    },
+    {
+     "partidos": 8,
+     "n": 149.859045,
+     "r": 0.693452,
+     "prevista": 0.697217
+    },
+    {
+     "partidos": 10,
+     "n": 187.870445,
+     "r": 0.739805,
+     "prevista": 0.742717
+    },
+    {
+     "partidos": 12,
+     "n": 225.862276,
+     "r": 0.77369,
+     "prevista": 0.776313
+    },
+    {
+     "partidos": 15,
+     "n": 282.835364,
+     "r": 0.809914,
+     "prevista": 0.812943
+    }
+   ],
+   "cohorte_curva": 1087,
+   "entre_temporadas": {
+    "pares": 1156,
+    "r": 0.821812,
+    "conservado": 0.93463
+   }
+  },
+  "STL%": {
+   "clave": "STL%",
+   "nombre": "% de robos",
+   "unidad": "minutos",
+   "minimo": 150,
+   "jugadores_temporada": 2240,
+   "jugadores": 905,
+   "media_liga": 0.018252,
+   "tau": 0.005276,
+   "liga": {
+    "tau2": 2.8e-05,
+    "sigma2": 0.009831,
+    "m": 353.204691,
+    "m_bajo": 312.302052,
+    "m_alto": 399.185493,
+    "distinguible": true,
+    "n_07": 824.144279
+   },
+   "puesto": {
+    "tau2": 2.2e-05,
+    "sigma2": 0.009837,
+    "m": 455.147694,
+    "m_bajo": 391.576315,
+    "m_alto": 524.54256,
+    "distinguible": true,
+    "n_07": 1062.011286,
+    "jugadores_temporada": 2198
+   },
+   "n_por_partido": 19.10793,
+   "partidos_05": 18.484718,
+   "partidos_07": 43.131008,
+   "n_mediana": 521.691667,
+   "n_maxima": 1082.316667,
+   "llegan_05": 0.749554,
+   "llegan_07": 0.059375,
+   "sensibilidad": {
+    "minimo_mitad": 350.399337,
+    "minimo_doble": 359.121667,
+    "sin_ponderar": 339.806514,
+    "cronologico": 379.640105,
+    "sin_2025_26": 361.19497,
+    "sin_2019_20_y_2020_21": 350.809001
+   },
+   "curva": [
+    {
+     "partidos": 2,
+     "n": 34.997312,
+     "r": 0.09057,
+     "prevista": 0.090152
+    },
+    {
+     "partidos": 4,
+     "n": 73.770991,
+     "r": 0.168627,
+     "prevista": 0.172776
+    },
+    {
+     "partidos": 6,
+     "n": 111.849859,
+     "r": 0.230645,
+     "prevista": 0.240509
+    },
+    {
+     "partidos": 8,
+     "n": 149.859045,
+     "r": 0.285802,
+     "prevista": 0.297893
+    },
+    {
+     "partidos": 10,
+     "n": 187.870445,
+     "r": 0.333612,
+     "prevista": 0.347217
+    },
+    {
+     "partidos": 12,
+     "n": 225.862276,
+     "r": 0.377196,
+     "prevista": 0.390045
+    },
+    {
+     "partidos": 15,
+     "n": 282.835364,
+     "r": 0.431351,
+     "prevista": 0.444682
+    }
+   ],
+   "cohorte_curva": 1087,
+   "entre_temporadas": {
+    "pares": 1156,
+    "r": 0.500654,
+    "conservado": 0.857708
+   }
+  },
+  "BLK%": {
+   "clave": "BLK%",
+   "nombre": "% de tapones",
+   "unidad": "minutos",
+   "minimo": 150,
+   "jugadores_temporada": 2240,
+   "jugadores": 905,
+   "media_liga": 0.013788,
+   "tau": 0.016329,
+   "liga": {
+    "tau2": 0.000267,
+    "sigma2": 0.014991,
+    "m": 56.226657,
+    "m_bajo": 48.094856,
+    "m_alto": 67.221107,
+    "distinguible": true,
+    "n_07": 131.195533
+   },
+   "puesto": {
+    "tau2": 0.000116,
+    "sigma2": 0.01496,
+    "m": 128.430183,
+    "m_bajo": 106.471961,
+    "m_alto": 157.813243,
+    "distinguible": true,
+    "n_07": 299.670427,
+    "jugadores_temporada": 2198
+   },
+   "n_por_partido": 19.10793,
+   "partidos_05": 2.942582,
+   "partidos_07": 6.866025,
+   "n_mediana": 521.691667,
+   "n_maxima": 1082.316667,
+   "llegan_05": 1.0,
+   "llegan_07": 1.0,
+   "sensibilidad": {
+    "minimo_mitad": 55.778988,
+    "minimo_doble": 57.999799,
+    "sin_ponderar": 54.133129,
+    "cronologico": 60.456905,
+    "sin_2025_26": 57.896336,
+    "sin_2019_20_y_2020_21": 56.270402
+   },
+   "curva": [
+    {
+     "partidos": 2,
+     "n": 34.997312,
+     "r": 0.371143,
+     "prevista": 0.383642
+    },
+    {
+     "partidos": 4,
+     "n": 73.770991,
+     "r": 0.553141,
+     "prevista": 0.567479
+    },
+    {
+     "partidos": 6,
+     "n": 111.849859,
+     "r": 0.654556,
+     "prevista": 0.66547
+    },
+    {
+     "partidos": 8,
+     "n": 149.859045,
+     "r": 0.717781,
+     "prevista": 0.727169
+    },
+    {
+     "partidos": 10,
+     "n": 187.870445,
+     "r": 0.760295,
+     "prevista": 0.769655
+    },
+    {
+     "partidos": 12,
+     "n": 225.862276,
+     "r": 0.793896,
+     "prevista": 0.800678
+    },
+    {
+     "partidos": 15,
+     "n": 282.835364,
+     "r": 0.827937,
+     "prevista": 0.83417
+    }
+   ],
+   "cohorte_curva": 1087,
+   "entre_temporadas": {
+    "pares": 1156,
+    "r": 0.86527,
+    "conservado": 1.001494
+   }
+  }
+ },
+ "prueba": {
+  "3P%": {
+   "5": {
+    "bruto": 0.141032,
+    "corregido": 0.062719,
+    "media": 0.06315,
+    "gana_a_bruto": 10,
+    "gana_a_media": 8,
+    "temporadas": 10
+   },
+   "10": {
+    "bruto": 0.102389,
+    "corregido": 0.064653,
+    "media": 0.06576,
+    "gana_a_bruto": 10,
+    "gana_a_media": 8,
+    "temporadas": 10
+   },
+   "15": {
+    "bruto": 0.092503,
+    "corregido": 0.069008,
+    "media": 0.070659,
+    "gana_a_bruto": 10,
+    "gana_a_media": 9,
+    "temporadas": 10
+   }
+  },
+  "2P%": {
+   "5": {
+    "bruto": 0.133377,
+    "corregido": 0.074148,
+    "media": 0.079012,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   },
+   "10": {
+    "bruto": 0.100209,
+    "corregido": 0.074722,
+    "media": 0.082201,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   },
+   "15": {
+    "bruto": 0.090451,
+    "corregido": 0.075744,
+    "media": 0.085176,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   }
+  },
+  "TL%": {
+   "5": {
+    "bruto": 0.172936,
+    "corregido": 0.095731,
+    "media": 0.10959,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   },
+   "10": {
+    "bruto": 0.123689,
+    "corregido": 0.092678,
+    "media": 0.112298,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   },
+   "15": {
+    "bruto": 0.105216,
+    "corregido": 0.09037,
+    "media": 0.115189,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   }
+  },
+  "eFG%": {
+   "5": {
+    "bruto": 0.123017,
+    "corregido": 0.064963,
+    "media": 0.067022,
+    "gana_a_bruto": 10,
+    "gana_a_media": 9,
+    "temporadas": 10
+   },
+   "10": {
+    "bruto": 0.092605,
+    "corregido": 0.067295,
+    "media": 0.070919,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   },
+   "15": {
+    "bruto": 0.08405,
+    "corregido": 0.069654,
+    "media": 0.074011,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   }
+  },
+  "TS%": {
+   "5": {
+    "bruto": 0.115185,
+    "corregido": 0.060756,
+    "media": 0.063023,
+    "gana_a_bruto": 10,
+    "gana_a_media": 9,
+    "temporadas": 10
+   },
+   "10": {
+    "bruto": 0.085333,
+    "corregido": 0.062048,
+    "media": 0.06629,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   },
+   "15": {
+    "bruto": 0.078,
+    "corregido": 0.06469,
+    "media": 0.069597,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   }
+  },
+  "TOV%": {
+   "5": {
+    "bruto": 0.06329,
+    "corregido": 0.039778,
+    "media": 0.045855,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   },
+   "10": {
+    "bruto": 0.048403,
+    "corregido": 0.039194,
+    "media": 0.047594,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   },
+   "15": {
+    "bruto": 0.044704,
+    "corregido": 0.039867,
+    "media": 0.049647,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   }
+  },
+  "FTr": {
+   "5": {
+    "bruto": 0.191928,
+    "corregido": 0.122682,
+    "media": 0.143062,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   },
+   "10": {
+    "bruto": 0.141287,
+    "corregido": 0.113242,
+    "media": 0.145567,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   },
+   "15": {
+    "bruto": 0.125691,
+    "corregido": 0.111348,
+    "media": 0.148551,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   }
+  },
+  "3PAr": {
+   "5": {
+    "bruto": 0.096536,
+    "corregido": 0.091357,
+    "media": 0.208069,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   },
+   "10": {
+    "bruto": 0.079067,
+    "corregido": 0.07755,
+    "media": 0.208636,
+    "gana_a_bruto": 7,
+    "gana_a_media": 10,
+    "temporadas": 10
+   },
+   "15": {
+    "bruto": 0.074319,
+    "corregido": 0.073385,
+    "media": 0.207003,
+    "gana_a_bruto": 7,
+    "gana_a_media": 10,
+    "temporadas": 10
+   }
+  },
+  "USG%": {
+   "5": {
+    "bruto": 0.03352,
+    "corregido": 0.029294,
+    "media": 0.047186,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   },
+   "10": {
+    "bruto": 0.027547,
+    "corregido": 0.025961,
+    "media": 0.047812,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   },
+   "15": {
+    "bruto": 0.025089,
+    "corregido": 0.024391,
+    "media": 0.048337,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   }
+  },
+  "AST%": {
+   "5": {
+    "bruto": 0.060365,
+    "corregido": 0.053126,
+    "media": 0.098159,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   },
+   "10": {
+    "bruto": 0.048084,
+    "corregido": 0.045948,
+    "media": 0.099654,
+    "gana_a_bruto": 9,
+    "gana_a_media": 10,
+    "temporadas": 10
+   },
+   "15": {
+    "bruto": 0.045007,
+    "corregido": 0.04381,
+    "media": 0.10083,
+    "gana_a_bruto": 8,
+    "gana_a_media": 10,
+    "temporadas": 10
+   }
+  },
+  "ORB%": {
+   "5": {
+    "bruto": 0.032679,
+    "corregido": 0.026245,
+    "media": 0.039605,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   },
+   "10": {
+    "bruto": 0.025354,
+    "corregido": 0.022883,
+    "media": 0.04008,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   },
+   "15": {
+    "bruto": 0.02307,
+    "corregido": 0.021745,
+    "media": 0.040272,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   }
+  },
+  "DRB%": {
+   "5": {
+    "bruto": 0.049222,
+    "corregido": 0.039953,
+    "media": 0.055049,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   },
+   "10": {
+    "bruto": 0.037296,
+    "corregido": 0.034876,
+    "media": 0.056211,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   },
+   "15": {
+    "bruto": 0.035132,
+    "corregido": 0.034236,
+    "media": 0.057942,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   }
+  },
+  "STL%": {
+   "5": {
+    "bruto": 0.011309,
+    "corregido": 0.006636,
+    "media": 0.00706,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   },
+   "10": {
+    "bruto": 0.008801,
+    "corregido": 0.006531,
+    "media": 0.007275,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   },
+   "15": {
+    "bruto": 0.008181,
+    "corregido": 0.006874,
+    "media": 0.007749,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   }
+  },
+  "BLK%": {
+   "5": {
+    "bruto": 0.014861,
+    "corregido": 0.011512,
+    "media": 0.017092,
+    "gana_a_bruto": 10,
+    "gana_a_media": 10,
+    "temporadas": 10
+   },
+   "10": {
+    "bruto": 0.011865,
+    "corregido": 0.010442,
+    "media": 0.017206,
+    "gana_a_bruto": 9,
+    "gana_a_media": 10,
+    "temporadas": 10
+   },
+   "15": {
+    "bruto": 0.010635,
+    "corregido": 0.009838,
+    "media": 0.017276,
+    "gana_a_bruto": 9,
+    "gana_a_media": 10,
+    "temporadas": 10
+   }
+  }
+ },
+ "exploratorio": {
+  "cruce_con_la_media": {
+   "casos": 42,
+   "aciertos": 42,
+   "fallos": []
+  },
+  "lideres_j14": {
+   "antes": 0.527875,
+   "despues": 0.399404,
+   "corregido": 0.390543,
+   "despues_max": 0.469697,
+   "despues_min": 0.333333,
+   "temporadas": [
+    {
+     "season": "2016_17",
+     "jugador": "Rafa Martínez",
+     "metidos": 32,
+     "intentos": 54,
+     "valor": 0.592593,
+     "corregido": 0.39715,
+     "resto_metidos": 26,
+     "resto_intentos": 68,
+     "resto": 0.382353
+    },
+    {
+     "season": "2017_18",
+     "jugador": "Marcus Eriksson",
+     "metidos": 34,
+     "intentos": 68,
+     "valor": 0.5,
+     "corregido": 0.382989,
+     "resto_metidos": 18,
+     "resto_intentos": 54,
+     "resto": 0.333333
+    },
+    {
+     "season": "2018_19",
+     "jugador": "Chris Singleton",
+     "metidos": 24,
+     "intentos": 47,
+     "valor": 0.510638,
+     "corregido": 0.382567,
+     "resto_metidos": 31,
+     "resto_intentos": 66,
+     "resto": 0.469697
+    },
+    {
+     "season": "2019_20",
+     "jugador": "Axel Bouteille",
+     "metidos": 37,
+     "intentos": 72,
+     "valor": 0.513889,
+     "corregido": 0.393675,
+     "resto_metidos": 26,
+     "resto_intentos": 64,
+     "resto": 0.40625
+    },
+    {
+     "season": "2020_21",
+     "jugador": "Francis Alonso",
+     "metidos": 28,
+     "intentos": 56,
+     "valor": 0.5,
+     "corregido": 0.389714,
+     "resto_metidos": 24,
+     "resto_intentos": 67,
+     "resto": 0.358209
+    },
+    {
+     "season": "2021_22",
+     "jugador": "Clevin Hannah",
+     "metidos": 34,
+     "intentos": 60,
+     "valor": 0.566667,
+     "corregido": 0.406826,
+     "resto_metidos": 46,
+     "resto_intentos": 111,
+     "resto": 0.414414
+    },
+    {
+     "season": "2022_23",
+     "jugador": "Daulton Hommes",
+     "metidos": 29,
+     "intentos": 50,
+     "valor": 0.58,
+     "corregido": 0.392746,
+     "resto_metidos": 14,
+     "resto_intentos": 38,
+     "resto": 0.368421
+    },
+    {
+     "season": "2023_24",
+     "jugador": "Álex Abrines",
+     "metidos": 22,
+     "intentos": 43,
+     "valor": 0.511628,
+     "corregido": 0.375374,
+     "resto_metidos": 17,
+     "resto_intentos": 43,
+     "resto": 0.395349
+    },
+    {
+     "season": "2024_25",
+     "jugador": "Brandon Taylor",
+     "metidos": 30,
+     "intentos": 60,
+     "valor": 0.5,
+     "corregido": 0.384527,
+     "resto_metidos": 31,
+     "resto_intentos": 83,
+     "resto": 0.373494
+    },
+    {
+     "season": "2025_26",
+     "jugador": "Kyle Kuric",
+     "metidos": 33,
+     "intentos": 64,
+     "valor": 0.515625,
+     "corregido": 0.38536,
+     "resto_metidos": 35,
+     "resto_intentos": 77,
+     "resto": 0.454545
+    }
+   ]
+  },
+  "umbral_del_triple": {
+   "temporadas": 19,
+   "jugadores": 15,
+   "jugadores_sumando_temporadas": 236,
+   "jugadores_sumando_temporadas_07": 71
+  },
+  "ruido_del_triple": {
+   "medido": 0.224226,
+   "moneda": 0.228602
+  }
+ },
+ "gancho": {
+  "jugador": "Dylan Osetkowski",
+  "equipo": "Valencia Basket",
+  "metidos": 23,
+  "intentos": 40,
+  "valor": 0.575,
+  "jornada": 14,
+  "hasta": "2026-12-27",
+  "candidatos": 74,
+  "media_liga": 0.36219,
+  "fiabilidad": 0.162557,
+  "corregido": 0.396784,
+  "semiancho_90": 0.049657
+ }
+}

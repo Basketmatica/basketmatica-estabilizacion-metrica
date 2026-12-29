@@ -1,6 +1,6 @@
 # Datos
 
-`acb_jugador_partido_<temporada>.parquet`: liga regular ACB, de 2016/17 a 2025/26. Un registro por jugador y partido, de quienes llegaron a jugar.
+`acb_jugador_partido_<temporada>.parquet`: liga regular ACB, de 2016/17 a 2025/26, y la 2026/27 hasta la jornada 14. Un registro por jugador y partido, de quienes llegaron a jugar.
 
 | Columna | Descripción |
 |---|---|
@@ -23,10 +23,14 @@
 | 2016/17 | 272 | 17 equipos |
 | 2019/20 | 223 | Suspendida por la pandemia |
 | 2020/21 | 342 | 19 equipos |
+| 2026/27 | 126 | En curso: jornadas 1 a 14, hasta el 27 de diciembre de 2026 |
 | Resto | 306 | 18 equipos |
 
 - **Puesto.** Es el más frecuente de cada jugador en esa temporada. En la 2025/26 no consta en la fuente recopilada y se toma el de su temporada más cercana: falta en los jugadores sin otra temporada, que suman el 16% de los minutos.
 - **Totales de equipo.** Se obtienen sumando a los jugadores. Los rebotes y pérdidas de equipo no están.
+
+- **2026/27.** No interviene en ningún umbral: solo se usa para el ejemplo que abre el artículo. A 20 de sus 2.822 registros les falta el puesto.
+- **Nombres.** En la 2026/27, acb.com escribe de dos formas el nombre de 11 jugadores. Para agrupar, usar `player_id`.
 
 ## Procedencia y uso
 

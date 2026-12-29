@@ -57,6 +57,25 @@ Con jugadores idénticos entre sí, el método declara diferencias en el 3% de l
 
 `(n·x + M·media) / (n + M)`. Con n = M, el dato y la media de la liga pesan lo mismo. La incertidumbre que queda sobre el nivel del jugador es τ·√(M/(n + M)), y el intervalo al 90%, ±1,645 veces eso. Supone que los niveles se reparten de forma aproximadamente normal.
 
+## Qué significa el 0,5
+
+Si se usa el dato en bruto para predecir el nivel de un jugador, el error cuadrático medio es σ²/n. Si se usa la media de la liga, es τ². Se igualan en n = σ²/τ² = M. Es decir, 0,5 es la muestra a partir de la cual el dato del jugador predice mejor que decir la media de la liga. Según el modelo, el dato corregido mejora a ambos con cualquier n.
+
+## Resultados de las comprobaciones
+
+- **Curva.** La correlación observada entre grupos de 2 a 15 partidos sigue a n/(n + M) con una diferencia máxima de 0,05 (3PAr con 2 partidos). Detalle en `outputs/tablas/curvas.csv`.
+- **Sensibilidad.** Ninguna variante cambia un umbral más de un 50%. Los mayores cambios aparecen al comparar primera y segunda mitad de la temporada: 3PAr (+41%), USG% (+31%) y AST% (+25%), métricas que dependen del papel del jugador. El umbral del 3P% va de 176 a 248 según la variante. Detalle en `outputs/tablas/sensibilidad.csv`.
+- **Entre temporadas.** En todas las métricas se conserva el 86% o más de la señal de una temporada a la siguiente, así que sumar temporadas consecutivas es razonable. Solo incluye a quienes siguen en la liga y cumplen los mínimos los dos años.
+
+## Análisis exploratorios, posteriores al preregistro
+
+Se decidieron después de ver los resultados y no tienen regla de decisión previa. Están en la clave `exploratorio` de `outputs/resultados.json`.
+
+1. **El cruce con la media.** Con 14 métricas y cortes de 5, 10 y 15 partidos (42 casos), se comprueba si el dato en bruto predice mejor que la media de la liga cuando el jugador típico ha pasado el umbral de 0,5, y peor cuando no. Se cumple en los 42.
+2. **Los líderes de 3P% tras la jornada 14** de las diez temporadas, con la misma regla que el ejemplo del artículo, y lo que hicieron en el resto. M sale de las diez temporadas, así que no es una prueba fuera de muestra.
+3. **Quién llega al umbral de triples** en una temporada y sumando varias.
+4. **Ruido del triple** por tiro frente al de una moneda: p·(1 − p) con la media de la liga.
+
 ## Límites del enfoque
 
 - M depende de lo distintos que sean los jugadores entre sí, no solo del ruido. En otra liga, o en un grupo más homogéneo, cambia.

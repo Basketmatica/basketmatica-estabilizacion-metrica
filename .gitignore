@@ -4,6 +4,5 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 .ipynb_checkpoints/
-.claude/
 # Material de difusión y recurso para suscriptores: no se publica
 recurso/
